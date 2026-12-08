@@ -23,6 +23,9 @@ services:
       - key: TWILIO_AUTH_TOKEN
         sync: false
       - key: TWILIO_FROM
+      - key: PUBLIC_URL
+  value: https://onrender.com
+
         sync: false
 databases:
   - name: vizhira-db
